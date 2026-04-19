@@ -1,0 +1,20 @@
+# ninja log v6
+33	480	1776592162313841120	ToDoList	9c76306e508250e2
+310	1773	1776541942168224643	CMakeFiles/ToDoList.dir/models/tache.cpp.o	a9655ddde49bd01b
+4	100	1776465298262845533	/home/rem/Documents/qt/Projet/ToDoList/build/CMakeFiles/cmake.verify_globs	5c809867ee8650a2
+5	54	1776549224353371734	/home/rem/Documents/qt/Projet/ToDoList/build/ToDoList_autogen/timestamp	f0d9014c88ee5936
+5	54	1776549224353371734	ToDoList_autogen/timestamp	f0d9014c88ee5936
+37	1965	1776548063472398634	CMakeFiles/ToDoList.dir/models/ListeTaches.cpp.o	42fbd25e05dd3103
+62	2244	1776549224410371507	CMakeFiles/ToDoList.dir/controllers/mainwindow.cpp.o	a7ccf1d185165f36
+6	11	1776592162290841073	qrc_styles.cpp	c59b590df74e13
+11	33	1776592162291841075	CMakeFiles/ToDoList.dir/qrc_styles.cpp.o	ac1ece171e7540e9
+6	11	1776592162290841073	/home/rem/Documents/qt/Projet/ToDoList/build/qrc_styles.cpp	c59b590df74e13
+281	3729	1776544950690098838	CMakeFiles/ToDoList.dir/ToDoList_autogen/mocs_compilation.cpp.o	a8b3bb2d01cc6d0e
+140	2907	1776464196237569089	CMakeFiles/ToDoList.dir/mainwindow.cpp.o	f84bd8d6e2d5d794
+5	54	1776549224353371734	ToDoList_autogen/mocs_compilation.cpp	f0d9014c88ee5936
+109	449	1776593019554692281	build.ninja	2fcae961ab537c27
+48	1606	1776548784302184499	CMakeFiles/ToDoList.dir/views/TacheWidget.cpp.o	7988efd3464c708
+5	54	1776549224353371734	/home/rem/Documents/qt/Projet/ToDoList/build/ToDoList_autogen/mocs_compilation.cpp	f0d9014c88ee5936
+281	3484	1776544950690525570	CMakeFiles/ToDoList.dir/main.cpp.o	424836307f90ee6b
+330	3076	1776544185859390091	CMakeFiles/ToDoList.dir/models/Tache.cpp.o	bc67031c99ae1348
+390	2416	1776369036548226996	CMakeFiles/ToDoList.dir/tache.cpp.o	ff08ff039bbe3a4e

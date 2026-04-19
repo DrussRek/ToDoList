@@ -1,0 +1,56 @@
+
+/* Style pour QListView */
+QListView {
+    background-color: #4080B3;
+    border: 1px solid #dddddd;
+    border-radius: 5px;
+    padding: 5px;
+    width: 100%;
+}
+
+QListView::item {
+    padding: 5px;
+    margin: 2px;
+    border: 1px solid #eeeeee;
+    border-radius: 3px;
+    width: 100%;
+}
+
+QListView::item:selected {
+    background-color: #e0f2fe;
+    border: 1px solid #4CAF50;
+}
+
+QListView::item:hover {
+    background-color: #f0f0f0;
+    
+}
+
+
+QWidget#tacheWidget {
+    background-color: white;
+    border: 1px solid #eeeeee;
+    border-radius: 5px;
+    margin: 2px;
+    padding: 2px;
+    width: 100%;
+}
+
+QLabel#tacheLabel {
+    font-size: 14px;
+    color: #666666;
+    padding: 2px;
+    min-height: 40px;    
+    width: 100%;
+}
+
+QLabel[priorite="1"] { color: #666666; }  /* Faible */
+QLabel[priorite="2"] { color: #333333; }  /* Normale */
+QLabel[priorite="3"] { color: #0066cc; }  /* Moyenne */
+QLabel[priorite="4"] { color: #ff6600; }  /* Haute */
+QLabel[priorite="5"] { color: #cc0000; }  /* Urgent */
+
+QLabel[terminee="true"] {
+    text-decoration: line-through;
+    color: #999999;
+}

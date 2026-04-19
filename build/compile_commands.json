@@ -1,0 +1,44 @@
+[
+{
+  "directory": "/home/rem/Documents/qt/Projet/ToDoList/build",
+  "command": "/usr/bin/g++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I/home/rem/Documents/qt/Projet/ToDoList/build/ToDoList_autogen/include -I/home/rem/Documents/qt/Projet/ToDoList -I/home/rem/Documents/qt/Projet/ToDoList/models -I/home/rem/Documents/qt/Projet/ToDoList/views -I/home/rem/Documents/qt/Projet/ToDoList/controllers -isystem /opt/Qt/6.11.0/gcc_64/include/QtWidgets -isystem /opt/Qt/6.11.0/gcc_64/include -isystem /opt/Qt/6.11.0/gcc_64/include/QtCore -isystem /opt/Qt/6.11.0/gcc_64/mkspecs/linux-g++ -isystem /opt/Qt/6.11.0/gcc_64/include/QtGui -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -std=gnu++17 -fPIC -o CMakeFiles/ToDoList.dir/ToDoList_autogen/mocs_compilation.cpp.o -c /home/rem/Documents/qt/Projet/ToDoList/build/ToDoList_autogen/mocs_compilation.cpp",
+  "file": "/home/rem/Documents/qt/Projet/ToDoList/build/ToDoList_autogen/mocs_compilation.cpp",
+  "output": "CMakeFiles/ToDoList.dir/ToDoList_autogen/mocs_compilation.cpp.o"
+},
+{
+  "directory": "/home/rem/Documents/qt/Projet/ToDoList/build",
+  "command": "/usr/bin/g++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I/home/rem/Documents/qt/Projet/ToDoList/build/ToDoList_autogen/include -I/home/rem/Documents/qt/Projet/ToDoList -I/home/rem/Documents/qt/Projet/ToDoList/models -I/home/rem/Documents/qt/Projet/ToDoList/views -I/home/rem/Documents/qt/Projet/ToDoList/controllers -isystem /opt/Qt/6.11.0/gcc_64/include/QtWidgets -isystem /opt/Qt/6.11.0/gcc_64/include -isystem /opt/Qt/6.11.0/gcc_64/include/QtCore -isystem /opt/Qt/6.11.0/gcc_64/mkspecs/linux-g++ -isystem /opt/Qt/6.11.0/gcc_64/include/QtGui -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -std=gnu++17 -fPIC -o CMakeFiles/ToDoList.dir/main.cpp.o -c /home/rem/Documents/qt/Projet/ToDoList/main.cpp",
+  "file": "/home/rem/Documents/qt/Projet/ToDoList/main.cpp",
+  "output": "CMakeFiles/ToDoList.dir/main.cpp.o"
+},
+{
+  "directory": "/home/rem/Documents/qt/Projet/ToDoList/build",
+  "command": "/usr/bin/g++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I/home/rem/Documents/qt/Projet/ToDoList/build/ToDoList_autogen/include -I/home/rem/Documents/qt/Projet/ToDoList -I/home/rem/Documents/qt/Projet/ToDoList/models -I/home/rem/Documents/qt/Projet/ToDoList/views -I/home/rem/Documents/qt/Projet/ToDoList/controllers -isystem /opt/Qt/6.11.0/gcc_64/include/QtWidgets -isystem /opt/Qt/6.11.0/gcc_64/include -isystem /opt/Qt/6.11.0/gcc_64/include/QtCore -isystem /opt/Qt/6.11.0/gcc_64/mkspecs/linux-g++ -isystem /opt/Qt/6.11.0/gcc_64/include/QtGui -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -std=gnu++17 -fPIC -o CMakeFiles/ToDoList.dir/controllers/mainwindow.cpp.o -c /home/rem/Documents/qt/Projet/ToDoList/controllers/mainwindow.cpp",
+  "file": "/home/rem/Documents/qt/Projet/ToDoList/controllers/mainwindow.cpp",
+  "output": "CMakeFiles/ToDoList.dir/controllers/mainwindow.cpp.o"
+},
+{
+  "directory": "/home/rem/Documents/qt/Projet/ToDoList/build",
+  "command": "/usr/bin/g++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I/home/rem/Documents/qt/Projet/ToDoList/build/ToDoList_autogen/include -I/home/rem/Documents/qt/Projet/ToDoList -I/home/rem/Documents/qt/Projet/ToDoList/models -I/home/rem/Documents/qt/Projet/ToDoList/views -I/home/rem/Documents/qt/Projet/ToDoList/controllers -isystem /opt/Qt/6.11.0/gcc_64/include/QtWidgets -isystem /opt/Qt/6.11.0/gcc_64/include -isystem /opt/Qt/6.11.0/gcc_64/include/QtCore -isystem /opt/Qt/6.11.0/gcc_64/mkspecs/linux-g++ -isystem /opt/Qt/6.11.0/gcc_64/include/QtGui -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -std=gnu++17 -fPIC -o CMakeFiles/ToDoList.dir/models/Tache.cpp.o -c /home/rem/Documents/qt/Projet/ToDoList/models/Tache.cpp",
+  "file": "/home/rem/Documents/qt/Projet/ToDoList/models/Tache.cpp",
+  "output": "CMakeFiles/ToDoList.dir/models/Tache.cpp.o"
+},
+{
+  "directory": "/home/rem/Documents/qt/Projet/ToDoList/build",
+  "command": "/usr/bin/g++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I/home/rem/Documents/qt/Projet/ToDoList/build/ToDoList_autogen/include -I/home/rem/Documents/qt/Projet/ToDoList -I/home/rem/Documents/qt/Projet/ToDoList/models -I/home/rem/Documents/qt/Projet/ToDoList/views -I/home/rem/Documents/qt/Projet/ToDoList/controllers -isystem /opt/Qt/6.11.0/gcc_64/include/QtWidgets -isystem /opt/Qt/6.11.0/gcc_64/include -isystem /opt/Qt/6.11.0/gcc_64/include/QtCore -isystem /opt/Qt/6.11.0/gcc_64/mkspecs/linux-g++ -isystem /opt/Qt/6.11.0/gcc_64/include/QtGui -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -std=gnu++17 -fPIC -o CMakeFiles/ToDoList.dir/models/ListeTaches.cpp.o -c /home/rem/Documents/qt/Projet/ToDoList/models/ListeTaches.cpp",
+  "file": "/home/rem/Documents/qt/Projet/ToDoList/models/ListeTaches.cpp",
+  "output": "CMakeFiles/ToDoList.dir/models/ListeTaches.cpp.o"
+},
+{
+  "directory": "/home/rem/Documents/qt/Projet/ToDoList/build",
+  "command": "/usr/bin/g++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I/home/rem/Documents/qt/Projet/ToDoList/build/ToDoList_autogen/include -I/home/rem/Documents/qt/Projet/ToDoList -I/home/rem/Documents/qt/Projet/ToDoList/models -I/home/rem/Documents/qt/Projet/ToDoList/views -I/home/rem/Documents/qt/Projet/ToDoList/controllers -isystem /opt/Qt/6.11.0/gcc_64/include/QtWidgets -isystem /opt/Qt/6.11.0/gcc_64/include -isystem /opt/Qt/6.11.0/gcc_64/include/QtCore -isystem /opt/Qt/6.11.0/gcc_64/mkspecs/linux-g++ -isystem /opt/Qt/6.11.0/gcc_64/include/QtGui -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -std=gnu++17 -fPIC -o CMakeFiles/ToDoList.dir/views/TacheWidget.cpp.o -c /home/rem/Documents/qt/Projet/ToDoList/views/TacheWidget.cpp",
+  "file": "/home/rem/Documents/qt/Projet/ToDoList/views/TacheWidget.cpp",
+  "output": "CMakeFiles/ToDoList.dir/views/TacheWidget.cpp.o"
+},
+{
+  "directory": "/home/rem/Documents/qt/Projet/ToDoList/build",
+  "command": "/usr/bin/g++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I/home/rem/Documents/qt/Projet/ToDoList/build/ToDoList_autogen/include -I/home/rem/Documents/qt/Projet/ToDoList -I/home/rem/Documents/qt/Projet/ToDoList/models -I/home/rem/Documents/qt/Projet/ToDoList/views -I/home/rem/Documents/qt/Projet/ToDoList/controllers -isystem /opt/Qt/6.11.0/gcc_64/include/QtWidgets -isystem /opt/Qt/6.11.0/gcc_64/include -isystem /opt/Qt/6.11.0/gcc_64/include/QtCore -isystem /opt/Qt/6.11.0/gcc_64/mkspecs/linux-g++ -isystem /opt/Qt/6.11.0/gcc_64/include/QtGui -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -std=gnu++17 -fPIC -o CMakeFiles/ToDoList.dir/qrc_styles.cpp.o -c /home/rem/Documents/qt/Projet/ToDoList/build/qrc_styles.cpp",
+  "file": "/home/rem/Documents/qt/Projet/ToDoList/build/qrc_styles.cpp",
+  "output": "CMakeFiles/ToDoList.dir/qrc_styles.cpp.o"
+}
+]

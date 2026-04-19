@@ -1,0 +1,21 @@
+QMainWindow {
+    background-color: #CC8585;
+    width: 100%;
+}
+
+QListWidget {
+    background-color: #39698F;
+    border: 1px solid #dddddd;
+    border-radius: 5px;
+    padding: 5px;
+    outline: none;
+    width: 100%;
+}
+
+QListWidget::item {
+    padding: 2px;
+    margin: 2px;
+    min-height: 60px;
+    height: auto;
+    width: 100%;
+}

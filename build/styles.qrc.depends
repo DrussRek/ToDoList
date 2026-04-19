@@ -1,0 +1,8 @@
+<RCC>
+    <qresource prefix="/">
+        <file>styles/buttons.qss</file>
+        <file>styles/global.qss</file>
+        <file>styles/inputs.qss</file>
+        <file>styles/tasks.qss</file>
+    </qresource>
+</RCC>

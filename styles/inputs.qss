@@ -1,0 +1,18 @@
+/* Champs de saisie */
+QLineEdit, QDateEdit, QSpinBox {
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    padding: 5px;
+    font-size: 14px;
+    background-color: #BA85CC;
+}
+
+QLineEdit:focus, QDateEdit:focus, QSpinBox:focus {
+    border: 1px solid #4CAF50;
+    background-color: #A323C4;
+}
+
+/* Placeholder */
+QLineEdit[placeholder="true"] {
+    color: #999999;
+}

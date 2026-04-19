@@ -1,0 +1,80 @@
+/* Bouton Supprimer */
+QPushButton#boutonSupprimer {
+    background-color: #ff4444;  /* Rouge */
+    color: white;
+    border-radius: 12px;
+    border: none;
+    min-width: 24px;
+    min-height: 24px;
+    font-size: 14px;
+    qproperty-alignment: AlignCenter;
+}
+
+QPushButton#boutonSupprimer:hover {
+    background-color: #cc0000;  /* Rouge plus foncé au survol */
+}
+
+QPushButton#boutonSupprimer:pressed {
+    background-color: #990000;  /* Rouge encore plus foncé quand enfoncé */
+}
+
+/* Bouton Terminer */
+QPushButton#boutonTerminer {
+    background-color: #00C851;  /* Vert */
+    color: white;
+    border-radius: 12px;
+    border: none;
+    min-width: 24px;
+    min-height: 24px;
+    font-size: 14px;
+    qproperty-alignment: AlignCenter;
+}
+
+QPushButton#boutonTerminer:hover {
+    background-color: #007E33;  /* Vert plus foncé au survol */
+}
+
+QPushButton#boutonTerminer:pressed {
+    background-color: #004D1A;  /* Vert encore plus foncé quand enfoncé */
+}
+
+/* Bouton Terminer désactivé */
+QPushButton#boutonTerminer:disabled {
+    background-color: #cccccc;  /* Gris */
+    color: #666666;
+}
+
+/* Bouton Ajouter */
+QPushButton#ajouterButton {
+    background-color: #4285F4;  /* Bleu */
+    color: white;
+    border-radius: 4px;
+    border: none;
+    padding: 5px 10px;
+    min-height: 30px;
+    font-size: 14px;
+}
+
+QPushButton#ajouterButton:hover {
+    background-color: #3367D6;
+}
+
+QPushButton#ajouterButton:pressed {
+    background-color: #2A56C6;
+}
+
+/* Boutons de tri */
+QPushButton[boutonTri="true"] {
+    background-color: #673AB7;  /* Violet */
+    color: white;
+    border-radius: 4px;
+    border: none;
+    padding: 5px 10px;
+    min-height: 30px;
+    font-size: 14px;
+    margin: 0 5px;
+}
+
+QPushButton[boutonTri="true"]:hover {
+    background-color: #5E35B1;
+}
